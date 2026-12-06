@@ -1,0 +1,16 @@
+# IDE settings
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local secrets and settings
+.env
+
+# Operating system files
+.DS_Store
